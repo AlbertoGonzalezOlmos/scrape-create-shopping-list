@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 254" fill="none" stroke="#183f34" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="star" d="M0-15Q2-2 12 0 2 2 0 15-2 2-12 0-2-2 0-15Z"/>
+    <g id="wheel">
+      <circle r="15.5" fill="#204539"/>
+      <circle cx="2" cy="-1" r="11" fill="white"/>
+      <circle cx="2" cy="-1" r="3.5" fill="#244939" stroke="none"/>
+    </g>
+  </defs>
+  <ellipse cx="298" cy="237" rx="140" ry="8" fill="#afd8ba" stroke="none"/>
+  <path d="M18 178c38 3 98-51 64-62-22-7-22 59 67 39" stroke="#609f80" stroke-width="2.2" stroke-dasharray="6 8"/>
+  <use href="#star" transform="translate(126 45) rotate(-12)" fill="#ffcf47" stroke-width="2.6"/>
+  <use href="#star" transform="translate(441 66) scale(.84)" fill="#fff" stroke-width="3"/>
+  <use href="#star" transform="translate(461 178) rotate(10) scale(.72)" fill="#ffcc41"/>
+  <use href="#star" transform="translate(107 211) scale(.54)" fill="#fff"/>
+  <path d="m125 125 44-3m-15 15 22-1m-43 47 51-5m-26 18 35-5" stroke-width="3" stroke="#488765"/>
+  <g transform="rotate(-5 294 142)">
+    <path d="M216 180q-37 29 2 29h154m-150 0 5 12m124-12 6 12" stroke-width="9"/>
+    <path d="M216 180q-37 29 2 29h154" stroke="white" stroke-width="3"/>
+    <use href="#wheel" x="229" y="225"/>
+    <use href="#wheel" x="359" y="225"/>
+    <!-- Vegetables behind the carton -->
+    <path d="M326 131c-20-44-16-72 6-69-4-13 13-23 23-15 2-25 37-22 34 2 19-6 26 16 11 25 19 11-2 36-24 32l-8 25" fill="#43955c"/>
+    <path d="M345 111q19-31 49-55m-28 33 23-4m-11-9 1-14" stroke-width="2.8"/>
+    <g transform="rotate(14 300 89)">
+      <path d="M267 56l10-17V28h50v11l16 17v88h-76z" fill="#fffdf3"/>
+      <path d="M267 56h50l10-17h-50m50 0 16 17h-26v88h26V56" fill="#86bdf5"/>
+      <path d="M277 39V28h50v11z" fill="#eef5fe"/>
+      <path d="M267 61h50v53c-16-14-29-1-50-10z" fill="#abcfff" stroke="none"/>
+      <path d="M267 56v70m50-70v70"/>
+      <path d="M292 69c-8 10-12 15-12 21 0 15 24 15 24 0 0-6-4-11-12-21Z" fill="white" stroke-width="2.6"/>
+      <path d="M325 66v23m7-23v14" stroke-width="2.1"/>
+    </g>
+    <!-- Scored baguette -->
+    <g transform="rotate(-22 236 94)">
+      <path d="M212 134C204 75 210 4 236 5c29 0 23 87 18 129Z" fill="#f3aa45"/>
+      <path d="M218 120c-9-56 0-113 18-113 12 0 17 24 17 45q-9 55-35 68" fill="#ffcc69" stroke="none"/>
+      <path d="M231 40q3-10 17-14m-22 36q7-12 25-14m-24 38q7-10 24-14" stroke="#fff0b5" stroke-width="8"/>
+      <path d="M228 38q7-10 19-13m-23 36q8-12 25-14m-24 38q7-11 24-14" stroke-width="2.6"/>
+      <path d="m222 26-2 6m0 16-1 4m20 42 2-2" stroke="#bd702f" stroke-width="2.4"/>
+    </g>
+    <path d="M209 127c-37-9-51-32-39-42-20-12-10-35 7-28-2-21 27-22 29-5 16-7 24 11 14 24 21-1 17 29 14 48" fill="#9bcf57"/>
+    <path d="M215 117q-9-27-33-51m21 26-19-6m12-3 2-15" stroke-width="2.8"/>
+    <!-- Tomato -->
+    <path d="M212 121c-8-32 14-44 35-35 29-12 44 14 33 38" fill="#fa6954"/>
+    <path d="M246 88q-2-11-13-14 15-2 17 9 4-7 17-8l-12 12 10 7-16-3-15 6 5-8-14-5q10-4 21 4Z" fill="#56a45b" stroke-width="2.6"/>
+    <path d="m224 102-3 6" stroke="#ffd0a8" stroke-width="5"/>
+    <!-- Citrus and leaf -->
+    <circle cx="363" cy="109" r="33" fill="#ff9845"/>
+    <path d="M365 77q2-10-6-16m7 14q8-24 32-15-10 22-32 15Z" fill="#73b750"/>
+    <path d="M342 97q2-6 9-8" stroke="#ffe79d" stroke-width="5"/>
+    <path d="M381 95h.5m-5-5h.5m1 12h.5" stroke="#c96325"/>
+    <!-- Handle and basket -->
+    <path d="M134 87h40q7 0 10 10l23 79" stroke-width="11"/>
+    <path d="M134 87h40q7 0 10 10l23 79" stroke="white" stroke-width="4"/>
+    <rect x="120" y="79" width="47" height="16" rx="8" fill="#47a56c"/>
+    <path d="M188 114h219l-20 64q-3 11-17 11H223q-13 0-16-12z" fill="#ffd454"/>
+    <path d="M190 118h214l-4 11H200l13 44q3 9 11 13-13 0-16-11z" fill="#f3ae3d" stroke="none"/>
+    <rect x="180" y="108" width="234" height="15" rx="7.5" fill="#ffdb64"/>
+    <path d="M194 114h196" stroke="#fff2ae" stroke-width="3.2"/>
+    <path d="m216 140 8 29m12-29 7 29m134-29-8 29m-12-29-6 29" stroke-width="7"/>
+    <path d="m216 140 8 29m12-29 7 29m134-29-8 29m-12-29-6 29" stroke="#e6f7e7" stroke-width="2.2"/>
+    <g fill="#163d32" stroke="none">
+      <ellipse cx="272" cy="149" rx="5" ry="7"/>
+      <ellipse cx="321" cy="149" rx="5" ry="7"/>
+    </g>
+    <path d="M285 155c4 13 19 13 23 0" stroke-width="4"/>
+    <path d="M264 161h10m45 0h10" stroke="#f69567" stroke-width="7"/>
+  </g>
+  <path d="m409 113 19-10m-16 21 26 1m-30 9 15 8" stroke-width="4"/>
+</svg>
