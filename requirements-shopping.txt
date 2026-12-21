@@ -1,0 +1,4 @@
+Flask>=3.1,<4
+beautifulsoup4>=4.12,<5
+urllib3>=2.2,<3
+playwright>=1.57,<2

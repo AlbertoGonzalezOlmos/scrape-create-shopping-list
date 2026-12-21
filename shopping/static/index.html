@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cartly - Shopping lists</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/"><img src="/static/logo.svg" width="39" alt="">Cartly</a>
+      <nav aria-label="Workspace">
+        <a href="#lists"><span data-icon="list"></span>Shopping lists</a>
+        <a href="#preferred"><span data-icon="heart"></span>Preferred items</a>
+        <a href="#shops"><span data-icon="store"></span>Shops</a>
+      </nav>
+      <button class="help" data-do="help"><span data-icon="help"></span>How it works</button>
+    </div>
+  </header>
+  <main class="wrap" id="main" aria-live="polite"></main>
+  <dialog aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Enable JavaScript to edit lists and receive product choices.</noscript>
+</body>
+</html>
